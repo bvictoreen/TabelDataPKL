@@ -1,0 +1,10 @@
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\bin\Debug\HalamanPerusahaanDataPKL.exe.config
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\bin\Debug\HalamanPerusahaanDataPKL.exe
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\bin\Debug\HalamanPerusahaanDataPKL.pdb
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.csproj.AssemblyReference.cache
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.Form1.resources
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.Properties.Resources.resources
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.csproj.GenerateResource.cache
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.csproj.CoreCompileInputs.cache
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.exe
+C:\Users\Swift GO 14\source\repos\HalamanPerusahaanDataPKL\HalamanPerusahaanDataPKL\obj\Debug\HalamanPerusahaanDataPKL.pdb
